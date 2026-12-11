@@ -1,0 +1,155 @@
+{
+  "summary": {
+    "model": "faster-whisper small (pretrained, int8, CPU, beam=5)",
+    "utterances": 10,
+    "corpus_wer": 0.02,
+    "corpus_cer": 0.0131,
+    "ref_words": 150,
+    "word_errors": 3,
+    "audio_seconds": 57.94,
+    "inference_seconds": 34.38,
+    "mean_rtf": 0.5935,
+    "top_substitutions": [
+      [
+        "fifteenth -> 15th",
+        1
+      ],
+      [
+        "pond -> upon",
+        1
+      ]
+    ]
+  },
+  "per_utterance": [
+    {
+      "id": "260-123286-0000",
+      "reference": "SATURDAY AUGUST FIFTEENTH THE SEA UNBROKEN ALL ROUND NO LAND IN SIGHT",
+      "hypothesis": "Saturday, August 15th. The sea unbroken all round. No land in sight.",
+      "wer": 0.0833,
+      "cer": 0.1014,
+      "rtf": 0.5506,
+      "audio_seconds": 7.04,
+      "inference_seconds": 3.876,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0001",
+      "reference": "THE HORIZON SEEMS EXTREMELY DISTANT",
+      "hypothesis": "The horizon seems extremely distant.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.9736,
+      "audio_seconds": 3.07,
+      "inference_seconds": 2.989,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0002",
+      "reference": "ALL MY DANGER AND SUFFERINGS WERE NEEDED TO STRIKE A SPARK OF HUMAN FEELING OUT OF HIM BUT NOW THAT I AM WELL HIS NATURE HAS RESUMED ITS SWAY",
+      "hypothesis": "All my danger and sufferings were needed to strike a spark of human feeling out of him. But now that I am well, his nature has resumed its sway.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.4187,
+      "audio_seconds": 9.985,
+      "inference_seconds": 4.181,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0003",
+      "reference": "YOU SEEM ANXIOUS MY UNCLE I SAID SEEING HIM CONTINUALLY WITH HIS GLASS TO HIS EYE ANXIOUS",
+      "hypothesis": "You seem anxious, my uncle,\" I said, seeing him continually with his glass to his eye. Anxious.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.5181,
+      "audio_seconds": 7.37,
+      "inference_seconds": 3.819,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0013",
+      "reference": "THE SHADOW OF THE RAFT WAS CLEARLY OUTLINED UPON THE SURFACE OF THE WAVES",
+      "hypothesis": "The shadow of the raft was clearly outlined upon the surface of the waves.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.7247,
+      "audio_seconds": 4.73,
+      "inference_seconds": 3.428,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0006",
+      "reference": "WE ARE LOSING TIME AND THE FACT IS I HAVE NOT COME ALL THIS WAY TO TAKE A LITTLE SAIL UPON A POND ON A RAFT",
+      "hypothesis": "We are losing time, and the fact is, I have not come all this way to take a little sail upon a pond on a raft.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.5024,
+      "audio_seconds": 7.405,
+      "inference_seconds": 3.72,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0007",
+      "reference": "HE CALLED THIS SEA A POND AND OUR LONG VOYAGE TAKING A LITTLE SAIL",
+      "hypothesis": "He called this sea upon and our long voyage taking a little sail",
+      "wer": 0.1429,
+      "cer": 0.0455,
+      "rtf": 0.6895,
+      "audio_seconds": 4.55,
+      "inference_seconds": 3.137,
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0008",
+      "reference": "THEREFORE DON'T TALK TO ME ABOUT VIEWS AND PROSPECTS",
+      "hypothesis": "Therefore, don't talk to me about views and prospects.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.8492,
+      "audio_seconds": 3.735,
+      "inference_seconds": 3.172,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0009",
+      "reference": "I TAKE THIS AS MY ANSWER AND I LEAVE THE PROFESSOR TO BITE HIS LIPS WITH IMPATIENCE",
+      "hypothesis": "I take this as my answer and I leave the professor to bite his lips with impatience.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.5419,
+      "audio_seconds": 5.795,
+      "inference_seconds": 3.141,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    },
+    {
+      "id": "260-123286-0011",
+      "reference": "NOTHING NEW WEATHER UNCHANGED THE WIND FRESHENS",
+      "hypothesis": "Nothing new, weather unchanged. The wind freshens.",
+      "wer": 0.0,
+      "cer": 0.0,
+      "rtf": 0.6867,
+      "audio_seconds": 4.255,
+      "inference_seconds": 2.922,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0
+    }
+  ]
+}
